@@ -100,6 +100,3 @@ Bu depo bootcamp'in **1. hafta** çalışmalarını kapsar. Programın devamınd
 **Oğuzhan Dilmaç**  
 GitHub: [Oguzhan61-dilmac](https://github.com/Oguzhan61-dilmac)
 
-## Lisans
-
-Bu depodaki eğitim materyalleri MIT lisansı kapsamında sunulmaktadır. Ayrıntılar için [`LICENSE`](LICENSE) dosyasını inceleyebilirsiniz.
